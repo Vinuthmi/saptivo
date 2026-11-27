@@ -13,11 +13,11 @@ let reduce = false;
 
 
 const imgs = {
-  cover: "/saptivo/images/features/data-security-and-encryption-technology-concept-2026-09-21-13-09-58-utc.webp",
+  cover: "/images/features/data-security-and-encryption-technology-concept-2026-09-21-13-09-58-utc.webp",
   contacts: [
-    "/saptivo/images/features/15.webp",
-    "/saptivo/images/features/12.jpg",
-    "/saptivo/images/features/10.jpg",
+    "/images/features/15.webp",
+    "/images/features/12.jpg",
+    "/images/features/10.jpg",
   ],
 };
 const coverOk = ref(true);

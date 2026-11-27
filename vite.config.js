@@ -5,7 +5,7 @@ import devtools from 'vite-plugin-vue-devtools'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
-  base: '/saptivo/',
+  base: '/',
   plugins: [vue(), devtools()],
   resolve: {
     alias: {

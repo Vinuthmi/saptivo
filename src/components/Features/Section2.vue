@@ -89,7 +89,7 @@ defineOptions({ name: "ChannelsPanels" });
 
 // Photos live in public/images/features/. File names are case sensitive (note the .JPG on the headset photo).
 // A missing file just shows the navy gradient, nothing breaks.
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const channels = [
   { name: "WhatsApp CRM", text: "A shared WhatsApp Business inbox with templates, bot triage and full chat history.", img: base + "15.webp" },
   { name: "3CX call integration", text: "Caller ID pop-ups, automatic call logs and click-to-call.", img: base + "3C.webp" },

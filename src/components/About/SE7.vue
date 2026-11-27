@@ -7,7 +7,7 @@ const root = ref(null);
 const shown = ref(false);
 const ok = ref(true);
 // image of this section, swap the path if you like
-const photo = "/saptivo/images/features/woman-working-on-laptop-at-wooden-desk-indoors-2026-09-23-06-34-55-utc (1).jpg";
+const photo = "/images/features/woman-working-on-laptop-at-wooden-desk-indoors-2026-09-23-06-34-55-utc (1).jpg";
 const still = ref(false);
 const n = ref(0);
 let timer = null;

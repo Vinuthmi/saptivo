@@ -12,11 +12,11 @@ let io = null;
 let cycle = null;
 let touched = false;
 
-/* Images: put your files in /public/saptivo/images/features/ and change the names here.
+/* Images: put your files in /public/images/features/ and change the names here.
    If a file is missing, an illustrated fallback (or the owner's initials) is shown instead. */
 const imgs = {
-  hero: "/saptivo/images/features/team-selection-or-recruitment-process-concept-2026-09-24-05-18-17-utc.webp",
-  owner: "/saptivo/images/10.jpg",
+  hero: "/images/features/team-selection-or-recruitment-process-concept-2026-09-24-05-18-17-utc.webp",
+  owner: "/images/10.jpg",
 };
 const heroOk = ref(true);
 const ownerOk = ref(true);

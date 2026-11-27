@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
 
 const qs = [

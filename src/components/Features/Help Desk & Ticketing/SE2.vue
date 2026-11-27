@@ -11,7 +11,7 @@ let timer = null;
 let restart = null;
 let inView = false;
 
-const imgs = { hero: "/saptivo/images/features/ddd.webp" };
+const imgs = { hero: "/images/features/ddd.webp" };
 const heroOk = ref(true);
 
 /* All targets, tickets and names are SAMPLE data. */

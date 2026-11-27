@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/frustrated-man-on-phone-at-desk-with-laptop-2026-10-27-20-05-16-utc.webp";
+const photo = "/images/features/frustrated-man-on-phone-at-desk-with-laptop-2026-10-27-20-05-16-utc.webp";
 
 const jobs = [
   { id: "JC-0905", what: "Six-monthly service", who: "Hasitha Traders", res: "amc", note: "Covered by AMC-112", at: 1 },

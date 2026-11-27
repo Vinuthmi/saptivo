@@ -72,8 +72,8 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
 
-const voxPhoto = "/saptivo/images/features/12.jpg";
-const sapPhoto = "/saptivo/images/features/13.jpg";
+const voxPhoto = "/images/features/12.jpg";
+const sapPhoto = "/images/features/13.jpg";
 const voxImageOk = ref(true);
 const sapImageOk = ref(true);
 

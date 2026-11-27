@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photoA = base + "3C.webp";
 const photoB = base + "10.jpg";
 

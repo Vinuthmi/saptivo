@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "smiling-man-with-headset-working-on-computer-2026-09-23-21-05-06-utc.JPG";
 const photoOk = ref(true);
 

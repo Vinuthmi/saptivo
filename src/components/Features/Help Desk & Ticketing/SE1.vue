@@ -9,13 +9,13 @@ const seen = ref(false);
 let io = null;
 const timers = [];
 
-/* Images: put your files in /public/saptivo/images/features/ and change the names here.
+/* Images: put your files in /public/images/features/ and change the names here.
    If a file is missing, the person's initials are shown instead. */
 const imgs = {
   owners: [
-    "/saptivo/images/features/owner-1.webp",
-    "/saptivo/images/features/owner-2.webp",
-    "/saptivo/images/features/owner-3.webp",
+    "/images/features/owner-1.webp",
+    "/images/features/owner-2.webp",
+    "/images/features/owner-3.webp",
   ],
 };
 const ownerOk = reactive([true, true, true]);

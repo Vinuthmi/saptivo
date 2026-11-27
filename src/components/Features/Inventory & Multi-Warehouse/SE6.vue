@@ -10,7 +10,7 @@ const avOk = ref(true);
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/smiling-woman-using-smartphone-in-front-of-green-w-2026-10-27-20-08-47-utc.jpg";
+const photo = "/images/features/smiling-woman-using-smartphone-in-front-of-green-w-2026-10-27-20-08-47-utc.jpg";
 
 const steps = [
   "Add products to the catalog with SKU, price and reorder level",

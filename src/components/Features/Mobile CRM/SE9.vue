@@ -131,7 +131,7 @@ h2 span { display: inline; }
 
 .grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 14px; align-items: stretch; }
 
-.lost { background: linear-gradient(135deg, rgba(253, 231, 237, .88), rgba(255, 241, 246, .9)), url("/saptivo/images/features/data-security-and-encryption-technology-concept-2026-09-21-13-09-58-utc.webp") center / cover; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.lost { background: linear-gradient(135deg, rgba(253, 231, 237, .88), rgba(255, 241, 246, .9)), url("/images/features/data-security-and-encryption-technology-concept-2026-09-21-13-09-58-utc.webp") center / cover; border-radius: 28px; padding: 22px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .tag { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 4px 14px; border-radius: 99px; background: #fff; color: var(--rose-i); }
 .phone { position: relative; width: 210px; flex: 1; min-height: 340px; background: #fff; border: 6px solid var(--ink); border-radius: 30px; padding: 34px 18px 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; transform: rotate(-4deg); }
 .notch { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 54px; height: 5px; border-radius: 4px; background: var(--ink); }

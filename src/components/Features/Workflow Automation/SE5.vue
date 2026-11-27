@@ -11,7 +11,7 @@ let io = null;
 let reduce = false;
 const HOLD = 135; // pct value where the loop restarts (shows the end state for a moment)
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const ownerPhoto = base + "smiling-man-with-headset-working-on-computer-2026-09-23-21-05-06-utc.JPG";
 const mgrPhoto = base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg";
 const ok = ref([true, true]);

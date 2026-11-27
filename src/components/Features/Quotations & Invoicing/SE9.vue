@@ -73,7 +73,7 @@ import { ref, onMounted, onBeforeUnmount } from "vue";
 defineOptions({ name: "SwitchFromExcelSection" });
 
 // Photo lives in public/images/features/ (file name is case sensitive). Missing file = pastel gradient.
-const photo = "/saptivo/images/features/13.jpg";
+const photo = "/images/features/13.jpg";
 const photoOk = ref(true);
 
 const fixes = [

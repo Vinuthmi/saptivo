@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "woman-with-digital-code-projection-on-face-2026-09-24-06-56-53-utc.webp";
 
 const seqs = [

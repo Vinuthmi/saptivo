@@ -13,7 +13,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "man-reviews-data-analytics-on-screen-at-desk-2026-09-21-15-22-10-utc.webp";
 
 const reports = [

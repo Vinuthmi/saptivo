@@ -13,7 +13,7 @@ let io = null;
 let reduce = false;
 const END = 7;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photoOk = ref([true, true, true]);
 
 const flows = [

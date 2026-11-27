@@ -424,7 +424,7 @@ defineOptions({
 ========================================= */
 
 const heroImage =
-  '/saptivo/images/features/smiling-woman-answers-landline-phone-in-office-2026-09-24-08-00-48-utc.webp'
+  '/images/features/smiling-woman-answers-landline-phone-in-office-2026-09-24-08-00-48-utc.webp'
 
 const imgOk = ref(true)
 
@@ -486,7 +486,7 @@ const teams = [
     text: 'Help for existing Saptivo customers.',
     cta: 'Contact support',
     subject: 'Customer support',
-    image: '/saptivo/images/features/smiling-woman-answers-landline-phone-in-office-2026-09-24-08-00-48-utc.webp'
+    image: '/images/features/smiling-woman-answers-landline-phone-in-office-2026-09-24-08-00-48-utc.webp'
   },
   {
     name: 'Partnerships',

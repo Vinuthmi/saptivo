@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
+const photo = "/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
 
 const step = computed(() => n.value % 11);
 const van = computed(() => (step.value >= 5 ? 10 : step.value >= 2 ? 4 : step.value >= 1 ? 5 : 6));

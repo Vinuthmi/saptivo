@@ -11,7 +11,7 @@ const n = ref(0);
 let timer = null;
 let io = null;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 // the big full image of this section, swap the path if you like
 const photo = base + "young.jpg";
 

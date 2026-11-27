@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 // Replace with real before / after photos of an installed unit.
 const beforePhoto = base + "tech-before.jpg";
 const afterPhoto = base + "tech-after.jpg";

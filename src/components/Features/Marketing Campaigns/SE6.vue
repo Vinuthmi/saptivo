@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "professional-man-working-on-laptop-in-modern-offic-2026-09-24-00-16-46-utc.webp";
 
 const checks = [

@@ -9,16 +9,16 @@ const photoOk = ref(true);
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/dd.webp";
+const photo = "/images/features/dd.webp";
 
 /* data */
 const industries = [
-  { id: "ac", n: "Air conditioning contractors", d: "Streamline HVAC maintenance, scheduling, and first-time fix rates.", img: "/saptivo/images/features/3C.webp" },
-  { id: "solar", n: "Solar power installers", d: "Manage panel installations, site surveys, and grid integration workflows.", img: "/saptivo/images/features/15.webp" },
-  { id: "gen", n: "Generator and power backup suppliers", d: "Track emergency callouts, AMCs, and load testing service records.", img: "/saptivo/images/features/12.jpg" },
-  { id: "lift", n: "Lift maintenance firms", d: "Ensure compliance, routine elevator inspections, and safety logging.", img: "/saptivo/images/features/mob.webp" },
-  { id: "cctv", n: "CCTV integrators", d: "Organize security system layouts, wiring tasks, and client sign-offs.", img: "/saptivo/images/features/14.jpg" },
-  { id: "water", n: "Water treatment companies", d: "Schedule filter replacements, chemical level checks, and regular routes.", img: "/saptivo/images/features/13.jpg" }
+  { id: "ac", n: "Air conditioning contractors", d: "Streamline HVAC maintenance, scheduling, and first-time fix rates.", img: "/images/features/3C.webp" },
+  { id: "solar", n: "Solar power installers", d: "Manage panel installations, site surveys, and grid integration workflows.", img: "/images/features/15.webp" },
+  { id: "gen", n: "Generator and power backup suppliers", d: "Track emergency callouts, AMCs, and load testing service records.", img: "/images/features/12.jpg" },
+  { id: "lift", n: "Lift maintenance firms", d: "Ensure compliance, routine elevator inspections, and safety logging.", img: "/images/features/mob.webp" },
+  { id: "cctv", n: "CCTV integrators", d: "Organize security system layouts, wiring tasks, and client sign-offs.", img: "/images/features/14.jpg" },
+  { id: "water", n: "Water treatment companies", d: "Schedule filter replacements, chemical level checks, and regular routes.", img: "/images/features/13.jpg" }
 ];
 
 onMounted(() => {

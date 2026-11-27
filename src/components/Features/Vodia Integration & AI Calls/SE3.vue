@@ -8,7 +8,7 @@ const shown = ref(false);
 const live = ref(false);
 let io = null;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photos = [
   base + "smiling-woman-using-smartphone-in-front-of-green-w-2026-10-27-20-08-47-utc.jpg",
   base + "man-using-point-of-sale-system-in-cafe-2026-09-23-07-53-09-utc.jpg",

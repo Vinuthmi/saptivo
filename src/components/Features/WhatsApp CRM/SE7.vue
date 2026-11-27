@@ -11,7 +11,7 @@ let io = null;
 let reduce = false;
 const LAST = 7;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const cards = [
   { k: "docs", tone: "lav", tag: "Quotations and invoices", photo: base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg" },
   { k: "retail", tone: "mint", tag: "Retailers", photo: base + "man-using-point-of-sale-system-in-cafe-2026-09-23-07-53-09-utc.jpg" },

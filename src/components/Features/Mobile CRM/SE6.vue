@@ -17,10 +17,10 @@ const cards = [
 ];
 
 // dark Saptivo logo, shown as the app icon. Change the path if the file lives elsewhere.
-const logo = encodeURI("/saptivo/images/features/images.png");
+const logo = encodeURI("/images/features/images.png");
 const logoOk = ref(true);
 // one background photo per card, swap the paths if you like
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const imgs = [
   base + "smiling-woman-using-smartphone-in-front-of-green-w-2026-10-27-20-08-47-utc.jpg",
   base + "confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg",

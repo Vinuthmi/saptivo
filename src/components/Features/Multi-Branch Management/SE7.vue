@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 
 const steps = [
   { t: "Create each branch with its name, address and invoice details", tone: "lav" },

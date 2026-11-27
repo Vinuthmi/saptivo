@@ -9,11 +9,11 @@ const seen = ref([]);
 let io = null;
 let cardIo = null;
 
-/* Images: put your files in /public/saptivo/images/features/ (e.g. 15.webp and 3C.webp) and
+/* Images: put your files in /public/images/features/ (e.g. 15.webp and 3C.webp) and
    change the names here. If a file is missing, an illustrated fallback is shown instead. */
 const imgs = {
-  hero: "/saptivo/images/features/15.webp",
-  route: "/saptivo/images/features/3C.webp",
+  hero: "/images/features/15.webp",
+  route: "/images/features/3C.webp",
 };
 const ok = ref({ hero: true, route: true });
 

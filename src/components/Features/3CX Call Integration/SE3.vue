@@ -117,7 +117,7 @@
 import { ref, onMounted, onBeforeUnmount } from "vue";
 
 // Photo lives in public/images/features/ (file name is case sensitive).
-const photo = "/saptivo/images/features/13.jpg";
+const photo = "/images/features/13.jpg";
 const root = ref(null);const seen = ref(false);
 const live = ref(false);
 const imgOk = ref(true);

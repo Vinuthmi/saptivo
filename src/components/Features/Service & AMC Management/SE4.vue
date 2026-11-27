@@ -11,11 +11,11 @@ let io = null;
 
 
 const imgs = {
-  hero: "/saptivo/images/features/dd.webp",
+  hero: "/images/features/dd.webp",
   techs: [
-    "/saptivo/images/features/15.webp",
-    "/saptivo/images/features/10.jpg",
-    "/saptivo/images/features/12.jpg",
+    "/images/features/15.webp",
+    "/images/features/10.jpg",
+    "/images/features/12.jpg",
   ],
 };
 const heroOk = ref(true);

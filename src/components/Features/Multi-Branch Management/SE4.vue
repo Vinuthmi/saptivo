@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const heroPhoto = "/saptivo/images/features/young.jpg";
+const heroPhoto = "/images/features/young.jpg";
 
 const LOW = 15;
 const sites = [

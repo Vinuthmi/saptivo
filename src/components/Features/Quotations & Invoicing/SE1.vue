@@ -84,7 +84,7 @@ defineOptions({ name: "QuoteBuilderSection" });
 
 // Photos live in public/images/features/ (file names are case sensitive).
 // A missing file just shows the pastel gradient.
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photos = [
   base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg",
   base + "man-using-point-of-sale-system-in-cafe-2026-09-23-07-53-09-utc.jpg",

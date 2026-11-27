@@ -105,9 +105,9 @@ import { ref, reactive, computed, onMounted, onBeforeUnmount } from "vue";
 
 // Use the actual feature images shipped in /public/images/features/.
 const photos = [
-  "/saptivo/images/features/10.jpg",
-  "/saptivo/images/features/12.jpg",
-  "/saptivo/images/features/13.jpg",
+  "/images/features/10.jpg",
+  "/images/features/12.jpg",
+  "/images/features/13.jpg",
 ].map((p) => encodeURI(p));
 const oks = reactive([true, true, true]);
 

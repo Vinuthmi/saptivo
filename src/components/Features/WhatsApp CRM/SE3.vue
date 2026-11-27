@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 const LAST = 6;
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photos = [
   base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg",
   base + "smiling-man-with-headset-working-on-computer-2026-09-23-21-05-06-utc.JPG",

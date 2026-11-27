@@ -14,7 +14,7 @@ let reduce = false;
 let counter = 4820;
 let cursor = 0;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg";
 const photoOk = ref(true);
 const banner = base + "smiling-man-with-headset-working-on-computer-2026-09-23-21-05-06-utc.JPG";

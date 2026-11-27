@@ -14,7 +14,7 @@ let io = null;
 let reduce = false;
 const timeouts = [];
 
-const photo = "/saptivo/images/features/12.jpg";
+const photo = "/images/features/12.jpg";
 
 const filters = ["All locations", "Head office", "Colombo", "Galle"];
 const locs = [

@@ -13,7 +13,7 @@ let io = null;
 let reduce = false;
 const END = 6;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const lanes = [
   { k: "sales", t: "Sales", tone: "lav", n: 3, who: "Hasitha", photo: base + "confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg", old: ["Quote for 8 laptops", "Price list request"] },
   { k: "support", t: "Support", tone: "rose", n: 2, who: "Nimali", photo: base + "smiling-man-with-headset-working-on-computer-2026-09-23-21-05-06-utc.JPG", old: ["Refund status", "Wrong item sent"] },

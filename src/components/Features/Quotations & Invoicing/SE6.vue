@@ -98,7 +98,7 @@ import { ref, reactive, computed, onMounted, onBeforeUnmount } from "vue";
 defineOptions({ name: "CatalogSection" });
 
 
-const photo = "/saptivo/images/features/woman-in-yellow-sitting-in-shopping-cart-2026-01-08-02-01-06-utc (1).jpg";
+const photo = "/images/features/woman-in-yellow-sitting-in-shopping-cart-2026-01-08-02-01-06-utc (1).jpg";
 const photoOk = ref(true);
 
 const features = [

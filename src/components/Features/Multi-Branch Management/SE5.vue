@@ -14,7 +14,7 @@ let io = null;
 let reduce = false;
 const timeouts = [];
 
-const photo = "/saptivo/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
+const photo = "/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
 
 const months = ["Jun", "Jul", "Aug", "Sep", "Oct", "Nov"];
 const data = {

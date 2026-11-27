@@ -125,10 +125,10 @@ import { ref, reactive, onMounted, onBeforeUnmount } from "vue";
 
 // Use the feature image set shipped in /public/images/features/.
 const photos = [
-  "/saptivo/images/features/10.jpg",
-  "/saptivo/images/features/12.jpg",
-  "/saptivo/images/features/13.jpg",
-  "/saptivo/images/features/14.jpg",
+  "/images/features/10.jpg",
+  "/images/features/12.jpg",
+  "/images/features/13.jpg",
+  "/images/features/14.jpg",
 ];
 const oks = reactive([true, true, true, true]);
 

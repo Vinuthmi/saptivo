@@ -11,7 +11,7 @@ let io = null;
 let timer = null;
 let touched = false;
 
-const imgs = { hero: "/saptivo/images/features/businesswoman-presents-finance-report-on-whiteboar-2026-09-21-13-35-17-utc.webp" };
+const imgs = { hero: "/images/features/businesswoman-presents-finance-report-on-whiteboar-2026-09-21-13-35-17-utc.webp" };
 const heroOk = ref(true);
 
 /* All figures are SAMPLE data (LKR millions of closed revenue per month). */

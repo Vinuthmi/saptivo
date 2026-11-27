@@ -119,8 +119,8 @@ const data = {
 const viewKeys = ["rep", "team", "branch", "month"];
 
 const photos = [
-  "/saptivo/images/features/SE4.jpg",
-  "/saptivo/images/features/threecolleagues-.jpg",
+  "/images/features/SE4.jpg",
+  "/images/features/threecolleagues-.jpg",
 ];
 const ok = ref(photos.map(() => true));
 const view = ref("rep");

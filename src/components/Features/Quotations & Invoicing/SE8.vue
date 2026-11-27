@@ -97,7 +97,7 @@ import { ref, computed, onMounted, onBeforeUnmount } from "vue";
 defineOptions({ name: "QuoteToCashSection" });
 
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photos = [
   base + "10.jpg",
   base + "13.jpg",

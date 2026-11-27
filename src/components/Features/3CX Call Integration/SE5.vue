@@ -113,9 +113,9 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from "vue";
 
-const mapPhoto = "/saptivo/images/features/10.jpg";
-const teamPhoto = "/saptivo/images/features/12.jpg";
-const providerPhoto = "/saptivo/images/features/13.jpg";
+const mapPhoto = "/images/features/10.jpg";
+const teamPhoto = "/images/features/12.jpg";
+const providerPhoto = "/images/features/13.jpg";
 const mapImageOk = ref(true);
 const teamImageOk = ref(true);
 const providerImageOk = ref(true);

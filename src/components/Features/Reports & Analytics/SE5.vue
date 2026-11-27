@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "woman-in-orange-sweater-working-from-home-office-2026-09-21-18-32-10-utc.webp";
 
 const freqs = [

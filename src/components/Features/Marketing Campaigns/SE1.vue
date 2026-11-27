@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "contemplative-man-using-phone-in-gray-suit-2026-09-23-19-59-43-utc.webp";
 
 const fields = ["Purchase history", "VIP tier", "Location", "Industry", "Lead source", "Deal stage", "AMC status"];

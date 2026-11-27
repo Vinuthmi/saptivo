@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const teamPhoto = base + "email-security-verification-with-padlock-on-green-2026-09-24-16-41-10-utc (1).jpg";
 
 const menu = [

@@ -12,8 +12,8 @@ let timer = null;
 let io = null;
 let touched = false;
 
-const logos = "/saptivo/images/clients/";
-const features = "/saptivo/images/features/";
+const logos = "/images/clients/";
+const features = "/images/features/";
 const products = [
   { k: "cart", n: "Cartinno", d: "E-commerce and POS", c: "lav", logo: logos + "cartinno.webp", bg: features + "Remove_words_and_high_quality_d416cd17.jpg" },
   { k: "vox", n: "Voxinnova", d: "Cloud phone systems built on 3CX", c: "sky", logo: logos + "voxinnova.png", bg: features + "Remove_words_keep_mobile_letters_9242dbf9.jpg" },
@@ -22,7 +22,7 @@ const products = [
   { k: "bed", n: "SaaSBeds", d: "Hotel reservations", c: "rose", logo: logos + "saasbeds.png", bg: features + "Remove_words_for_background_image_e927841d_2K.jpg" },
 ];
 // the Saptivo logo (dark logo on white)
-const hubLogo = encodeURI("/saptivo/images/clients/images.png");
+const hubLogo = encodeURI("/images/clients/images.png");
 const hubOk = ref(true);
 const bad = reactive({}); // products whose logo file did not load
 

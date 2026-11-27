@@ -12,7 +12,7 @@ const manual = ref(-1);
 let timer = null;
 let io = null;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "enthusiastic-man-talking-on-phone-in-office-2026-09-22-05-25-14-utc.webp";
 
 const items = [

@@ -13,7 +13,7 @@ let io = null;
 let reduce = false;
 const END = 6;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "smiling-woman-using-smartphone-in-front-of-green-w-2026-10-27-20-08-47-utc.jpg";
 const photoOk = ref(true);
 

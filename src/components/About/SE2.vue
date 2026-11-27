@@ -12,7 +12,7 @@ let io = null;
 let reduce = false;
 let touched = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "business-meeting-in-modern-co-working-space-2026-09-22-06-25-35-utc.webp";
 
 const items = [

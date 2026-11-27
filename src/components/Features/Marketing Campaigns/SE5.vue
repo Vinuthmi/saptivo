@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "hands-with-tattoos-using-laptop-viewing-live-musi-2026-09-25-07-57-49-utc.webp";
 
 const camps = [

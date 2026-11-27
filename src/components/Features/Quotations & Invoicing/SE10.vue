@@ -69,7 +69,7 @@ import { ref, computed, onMounted, onBeforeUnmount } from "vue";
 defineOptions({ name: "WhoUsesQuotesSection" });
 
 // Photos live in public/images/features/ (file names are case sensitive). Missing file = pastel tile.
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 
 const audiences = [
   {

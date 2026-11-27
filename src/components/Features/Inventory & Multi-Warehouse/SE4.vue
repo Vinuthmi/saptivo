@@ -12,9 +12,9 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
+const photo = "/images/features/confident-man-uses-cellphone-near-modern-city-buil-2026-09-24-03-29-45-utc.jpg";
 
-const stkPhoto = "/saptivo/images/features/10.jpg";
+const stkPhoto = "/images/features/10.jpg";
 
 const hepa = computed(() => (step.value >= 2 ? 138 : 140));
 const comp = computed(() => (step.value >= 4 ? 11 : 12));

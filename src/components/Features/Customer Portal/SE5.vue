@@ -11,7 +11,7 @@ const n = ref(0);
 let timer = null;
 let io = null;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 // the big image of this section, swap the path if you like
 const photo = base + "smiling-woman-working-at-computer-in-office-2026-09-21-22-49-47-utc.webp";
 

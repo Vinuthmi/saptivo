@@ -7,7 +7,7 @@ const root = ref(null);
 const shown = ref(false);
 let io = null;
 
-const dir = "/saptivo/images/features/";
+const dir = "/images/features/";
 const customers = [
   { n: "Tree of Life Nature Resort", logo: dir + "treeoflife.png" },
   { n: "Nilkamal", logo: dir + "Nilkamal.webp" },

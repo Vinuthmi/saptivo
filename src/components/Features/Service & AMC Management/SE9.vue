@@ -12,7 +12,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const photo = "/saptivo/images/features/professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg";
+const photo = "/images/features/professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg";
 
 const items = [
   "Technician productivity and first-time fix rate",

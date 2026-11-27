@@ -6,7 +6,7 @@ defineOptions({ name: "WinMoreCustomersSection" });
 const root = ref(null);
 const shown = ref(false);
 const ok = ref(true);
-const photo = "/saptivo/images/features/team-selection-or-recruitment-process-concept-2026-09-24-05-18-17-utc.webp";
+const photo = "/images/features/team-selection-or-recruitment-process-concept-2026-09-24-05-18-17-utc.webp";
 const still = ref(false);
 const n = ref(0);
 const manual = ref(-1);

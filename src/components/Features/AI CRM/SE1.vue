@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "woman-checking-in-at-hotel-reception-desk-2026-09-23-00-07-03-utc.webp";
 
 const sub = computed(() => (reduce ? 8 : n.value % 10));

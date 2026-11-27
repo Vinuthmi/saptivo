@@ -11,7 +11,7 @@ let timer = null;
 let io = null;
 let reduce = false;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const avatar = base + "man-using-point-of-sale-system-in-cafe-2026-09-23-07-53-09-utc.jpg";
 const avatarOk = ref(true);
 

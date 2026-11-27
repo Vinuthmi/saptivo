@@ -12,7 +12,7 @@ let io = null;
 let reduce = false;
 const END = 8;
 
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const photo = base + "professional-woman-during-online-meeting-in-modern-2026-09-21-18-23-13-utc.jpg";
 const photoOk = ref(true);
 

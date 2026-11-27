@@ -6,7 +6,7 @@ defineOptions({ name: "WhyWeBuiltSection" });
 const root = ref(null);
 const shown = ref(false);
 // one image for each pane, swap the paths if you like
-const base = "/saptivo/images/features/";
+const base = "/images/features/";
 const imgBefore = base + "supportive-friends-comforting-a-man-during-difficu-2026-09-25-08-51-33-utc (1).webp";
 const imgAfter = base + "creative-team-collaborating-on-project-in-modern-o-2026-09-22-00-26-50-utc.webp";
 const okB = ref(true);

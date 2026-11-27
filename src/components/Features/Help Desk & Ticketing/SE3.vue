@@ -11,15 +11,15 @@ let cycle = null;
 let escTimer = null;
 let touched = false;
 
-/* Images: put your files in /public/saptivo/images/features/ and change the names here.
+/* Images: put your files in /public/images/features/ and change the names here.
    If a file is missing, the person's initials are shown instead. */
 const imgs = {
   agents: [
-    "/saptivo/images/features/agent-1.webp",
-    "/saptivo/images/features/agent-2.webp",
-    "/saptivo/images/features/agent-3.webp",
-    "/saptivo/images/features/agent-4.webp",
-    "/saptivo/images/features/agent-5.webp",
+    "/images/features/agent-1.webp",
+    "/images/features/agent-2.webp",
+    "/images/features/agent-3.webp",
+    "/images/features/agent-4.webp",
+    "/images/features/agent-5.webp",
   ],
 };
 const ok = reactive([true, true, true, true, true]);
