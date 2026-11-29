@@ -33,7 +33,7 @@
             v-if="!imgFailed"
             class="oc-img"
             :src="photo"
-            alt=""
+            alt="Sales and support team collaborating in Saptivo all-in-one CRM"
             loading="lazy"
             decoding="async"
             draggable="false"

@@ -364,7 +364,7 @@ const features = [
 
     description:
 
-      'Create branded PDF quotations from your product catalog in seconds, send them on WhatsApp or email, and convert approved quotes into tax invoices in one click. VAT, discounts and multicurrency are built in.',
+      'Create branded PDF proposals and quotations from your product catalog in seconds, send them on WhatsApp or email, and convert approved quotes into tax invoices with payment links in one click — a complete proposal to invoice CRM with VAT, discounts and multicurrency built in.',
 
     bg: '#F0DBC6',
 
