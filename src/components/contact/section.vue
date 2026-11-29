@@ -436,19 +436,19 @@ const phones = [
   {
     country: 'Sri Lanka',
     flag: 'https://flagcdn.com/w80/lk.png',
-    number: '+94 11 200 0569',
+    number: '+94 112 000 569',
     href: 'tel:+94112000569'
   },
   {
     country: 'Australia',
     flag: 'https://flagcdn.com/w80/au.png',
-    number: '+61 2 8880 0333',
+    number: '+61 2 888 00 333',
     href: 'tel:+61288800333'
   },
   {
     country: 'Canada',
     flag: 'https://flagcdn.com/w80/ca.png',
-    number: '+1 403 800 0111',
+    number: '+1 403 8 000 111',
     href: 'tel:+14038000111'
   }
 ]
