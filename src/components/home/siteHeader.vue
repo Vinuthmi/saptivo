@@ -11,9 +11,9 @@ defineOptions({ name: 'IpsovaNavbar' })
 const logoSrc = `${import.meta.env.BASE_URL}saptivo-logo.png`
 /* Regional contact numbers in international format */
 const phones = [
-  { label: 'Sri Lanka', flag: 'https://flagcdn.com/w40/lk.png', number: '+94 11 200 0569', href: 'tel:+94112000569' },
-  { label: 'Australia', flag: 'https://flagcdn.com/w40/au.png', number: '+61 2 8880 0333', href: 'tel:+61288800333' },
-  { label: 'Canada', flag: 'https://flagcdn.com/w40/ca.png', number: '+1 403 800 0111', href: 'tel:+14038000111' }
+  { label: 'Sri Lanka', flag: 'https://flagcdn.com/w40/lk.png', number: '+94 112 000 569', href: 'tel:+94112000569' },
+  { label: 'Australia', flag: 'https://flagcdn.com/w40/au.png', number: '+61 2 888 00 333', href: 'tel:+61288800333' },
+  { label: 'Canada', flag: 'https://flagcdn.com/w40/ca.png', number: '+1 403 8 000 111', href: 'tel:+14038000111' }
 ]
 const menuOpen = ref(false)
 const openMenu = ref(null) // 'features' | 'industries' | 'reseller' | null (desktop dropdowns)
