@@ -376,7 +376,7 @@ onBeforeUnmount(() => {
                   </div>
                 </div>
                 <div class="mm-card">
-                  <img :src="menuPhotos.features" alt="" loading="lazy" decoding="async" @error="$event.target.style.display = 'none'" />
+                  <img :src="menuPhotos.features" alt="Saptivo CRM reseller partner program" loading="lazy" decoding="async" @error="$event.target.style.display = 'none'" />
                   <div class="mm-card-ov">
                     <strong>Ready to grow with Saptivo?</strong>
                     <router-link to="/reseller/signup/" class="mm-go" aria-label="Become a Reseller" @click="closeAll"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg></router-link>

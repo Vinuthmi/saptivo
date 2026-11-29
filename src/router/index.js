@@ -12,16 +12,31 @@ const routes = [
         path: '',
         name: 'home',
         component: () => import('../views/homeView.vue'),
+        meta: {
+          title: 'Saptivo CRM Software for Sri Lankan Businesses',
+          description:
+            'Saptivo CRM for Sri Lankan businesses: manage leads, send proposals, turn them into invoices with payment links and track customers. Book a free demo.',
+        },
       },
       {
         path: 'features/',
         name: 'features',
         component: () => import('../views/featuresView.vue'),
+        meta: {
+          title: 'All-in-One CRM Features | Sales, WhatsApp, 3CX & Invoicing | Saptivo',
+          description:
+            'Explore all 16 Saptivo CRM modules: lead management, sales pipeline, proposals to invoices, WhatsApp Business API, 3CX calls, multi-branch and AMC service.',
+        },
       },
       {
         path: 'features/lead-management/',
         name: 'lead-management',
         component: () => import('../views/LeadManagementView.vue'),
+        meta: {
+          title: 'Lead & Contact Management CRM Software | Saptivo',
+          description:
+            'Capture enquiries from your website, Facebook Lead Ads and WhatsApp automatically, merge duplicates, score leads and assign them in seconds.',
+        },
       },
       {
         path: 'features/multi-branch-management/',
@@ -67,56 +82,111 @@ const routes = [
         path: 'features/sales-pipeline/',
         name: 'sales-pipeline',
         component: () => import('../views/SalesPipelineView.vue'),
+        meta: {
+          title: 'Sales Pipeline & Deal Tracking CRM | Saptivo',
+          description:
+            'Track every deal across custom stages, automate follow-up reminders and see real-time weighted revenue forecasts with Saptivo CRM.',
+        },
       },
       {
         path: 'features/quotations-invoicing/',
         name: 'quotations-invoicing',
         component: () => import('../views/Quotations&Invoicing.vue'),
+        meta: {
+          title: 'Quotations, Proposals & Invoicing CRM Software | Saptivo',
+          description:
+            'Create branded proposals and quotations, send them via WhatsApp or email, and convert approved quotes into tax invoices with payment links in one click.',
+        },
       },
       {
         path: 'features/whatsapp-crm/',
         name: 'whatsapp-crm',
         component: () => import('../views/WhatsAppCRM.vue'),
+        meta: {
+          title: 'WhatsApp Business API CRM Software | Shared Team Inbox | Saptivo',
+          description:
+            'Give your sales and support teams one shared WhatsApp Business API inbox. Assign chats, send approved templates and log every conversation to the customer timeline.',
+        },
       },
       {
         path: 'features/3cx-crm-integration/',
         name: '3CX Call Integration',
         component: () => import('../views/3CX_Call.vue'),
+        meta: {
+          title: '3CX CRM Integration | Caller Pop-Up & Automatic Call Logging | Saptivo',
+          description:
+            'Connect your 3CX phone system to Saptivo CRM for instant caller ID pop-ups, click-to-call and automatic inbound, outbound and missed call logging.',
+        },
       },
       {
         path: 'features/3CX/',
         name: '3CX Call Integration Legacy',
         component: () => import('../views/3CX_Call.vue'),
+        meta: {
+          title: '3CX CRM Integration | Caller Pop-Up & Automatic Call Logging | Saptivo',
+          description:
+            'Connect your 3CX phone system to Saptivo CRM for instant caller ID pop-ups, click-to-call and automatic inbound, outbound and missed call logging.',
+        },
       },
       {
         path: 'features/vodia-integration/',
         name: 'Vodia Integration & AI Calls',
         component: () => import('../views/VodiaIntegration&AiCalls.vue'),
+        meta: {
+          title: 'Vodia PBX CRM Integration & AI Voice Agents | Saptivo',
+          description:
+            'Integrate Vodia PBX with Saptivo CRM to match callers, log call activity automatically and automate reminder and follow-up calls with AI voice agents.',
+        },
       },
       {
         path: 'features/workflow-automation/',
         name: 'Workflow Automation',
         component: () => import('../views/WorkflowAutomationView.vue'),
+        meta: {
+          title: 'CRM Workflow Automation Software | Saptivo',
+          description:
+            'Automate lead assignment, follow-up tasks, WhatsApp notifications and status updates across your sales and service workflows.',
+        },
       },
       {
         path: 'features/marketing-campaigns/',
         name: 'Marketing Campaigns',
-        component: () => import('../views/marketing-campaigns.vue')
+        component: () => import('../views/marketing-campaigns.vue'),
+        meta: {
+          title: 'CRM Marketing Campaigns | Email, SMS & WhatsApp | Saptivo',
+          description:
+            'Segment your customer database and run targeted WhatsApp, SMS and email marketing campaigns with measurable conversion tracking.',
+        },
       },
       {
         path: 'features/ai-crm/',
         name: 'AI CRM',
-        component: () => import('../views/AICRM.vue')
+        component: () => import('../views/AICRM.vue'),
+        meta: {
+          title: 'AI CRM Software | Lead Scoring, Reply Drafts & Insights | Saptivo',
+          description:
+            'Use built-in AI across Saptivo CRM to score leads, summarize customer conversations, draft replies and surface revenue insights.',
+        },
       },
       {
         path: 'features/customer-portal/',
         name: 'Customer Portal',
-        component: () => import('../views/customer-portal.vue')
+        component: () => import('../views/customer-portal.vue'),
+        meta: {
+          title: 'Self-Service Customer Portal CRM | Quotes, Invoices & Tickets | Saptivo',
+          description:
+            'Give customers a branded self-service portal to review proposals, pay invoices online and track support tickets.',
+        },
       },
       {
         path: 'features/mobile-crm/',
         name: 'Mobile CRM',
-        component: () => import('../views/MobileCRM.vue')
+        component: () => import('../views/MobileCRM.vue'),
+        meta: {
+          title: 'Mobile CRM App for Field Sales & Service Teams | Saptivo',
+          description:
+            'Access customer records, update deals, send quotations and log field service visits from anywhere with Saptivo Mobile CRM.',
+        },
       },
       {
         path: 'features/reports-analytics/',
@@ -273,15 +343,42 @@ const router = createRouter({
   },
 })
 
-const defaultTitle = 'CRM Software in Sri Lanka | All-in-One Cloud CRM – Saptivo'
+const siteOrigin = 'https://saptivo.com'
+const defaultTitle = 'Saptivo CRM Software for Sri Lankan Businesses'
 const defaultDescription =
-  'Manage leads, WhatsApp chats, 3CX calls, quotations and invoices in one cloud CRM. No setup fee. Start your 14-day free trial of Saptivo today.'
+  'Saptivo CRM for Sri Lankan businesses: manage leads, send proposals, turn them into invoices with payment links and track customers. Book a free demo.'
 
 router.afterEach((to) => {
-  document.title = to.meta.title ?? defaultTitle
+  const title = to.meta.title ?? defaultTitle
+  const desc = to.meta.description ?? defaultDescription
+  const cleanPath = to.path === '/' ? '/' : `${to.path.replace(/\/+$/, '')}/`
+  const canonicalUrl = `${siteOrigin}${cleanPath}`
+
+  document.title = title
+
   const description = document.querySelector('meta[name="description"]')
   if (description) {
-    description.setAttribute('content', to.meta.description ?? defaultDescription)
+    description.setAttribute('content', desc)
+  }
+
+  const canonical = document.querySelector('link[rel="canonical"]')
+  if (canonical) {
+    canonical.setAttribute('href', canonicalUrl)
+  }
+
+  const ogTitle = document.querySelector('meta[property="og:title"]')
+  if (ogTitle) {
+    ogTitle.setAttribute('content', title)
+  }
+
+  const ogDescription = document.querySelector('meta[property="og:description"]')
+  if (ogDescription) {
+    ogDescription.setAttribute('content', desc)
+  }
+
+  const ogUrl = document.querySelector('meta[property="og:url"]')
+  if (ogUrl) {
+    ogUrl.setAttribute('content', canonicalUrl)
   }
 })
 

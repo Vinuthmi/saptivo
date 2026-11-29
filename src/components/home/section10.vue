@@ -14,7 +14,7 @@
           <article v-for="t in tiles" :key="t.key" class="cm-tile" :class="t.kind === 'vis' ? ['cm-vis', t.bg] : t.kind === 'photo' ? 'cm-photo' : 'cm-txt'" :style="{ '--w': t.w, '--k': t.k }">
             <!-- ============ photo tile ============ -->
             <template v-if="t.kind === 'photo'">
-              <img class="cm-img" :src="t.src" :style="{ objectPosition: t.pos }" alt="" loading="lazy" draggable="false" @error="$event.target.style.display = 'none'" />
+              <img class="cm-img" :src="t.src" :style="{ objectPosition: t.pos }" :alt="t.alt || ''" loading="lazy" draggable="false" @error="$event.target.style.display = 'none'" />
               <div class="cm-pill lt ph" :class="t.side" aria-hidden="true">
                 <i class="ac"><svg viewBox="0 0 24 24"><path :d="t.pill[2]" /></svg></i>
                 <span><b>{{ t.pill[0] }}</b><small>{{ t.pill[1] }}</small></span>
@@ -154,9 +154,9 @@ const photos = [
   `${import.meta.env.BASE_URL}images/marquee-tablet-dashboard.png`,
 ]
 const photoMeta = [
-  { w: 380, pos: '50% 30%', side: 'bl', pill: ['Loyalty points added', 'Emily Davis · Gold tier', 'M4 12.500 9 17.500 20 6.500'] },
-  { w: 420, pos: '50% 50%', side: 'br', pill: ['Bulk quote accepted', 'BQ-0042 · LKR 192,500', 'M4 12.500 9 17.500 20 6.500'] },
-  { w: 360, pos: '78% 40%', side: 'bl', pill: ['AMC visit scheduled', 'Preventive · Thu 09:30', 'M4 12.500 9 17.500 20 6.500'] },
+  { w: 380, pos: '50% 30%', side: 'bl', alt: 'Retail staff managing customer loyalty tiers in Saptivo CRM', pill: ['Loyalty points added', 'Emily Davis · Gold tier', 'M4 12.500 9 17.500 20 6.500'] },
+  { w: 420, pos: '50% 50%', side: 'br', alt: 'Saptivo CRM dashboard showing bulk quotation and revenue analytics on a tablet', pill: ['Bulk quote accepted', 'BQ-0042 · LKR 192,500', 'M4 12.500 9 17.500 20 6.500'] },
+  { w: 360, pos: '78% 40%', side: 'bl', alt: 'Field service technician scheduling an annual maintenance contract visit', pill: ['AMC visit scheduled', 'Preventive · Thu 09:30', 'M4 12.500 9 17.500 20 6.500'] },
 ]
 const photoTile = (n) => ({
   ...photoMeta[n % photoMeta.length],

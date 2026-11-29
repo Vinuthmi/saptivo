@@ -1,4 +1,4 @@
-﻿<template>
+<template>
   <section ref="rootEl" class="ms" :class="{ 'ms-js': mounted, 'ms-in': revealed }" aria-labelledby="ms-title">
     <div class="ms-wrap">
       <h2 id="ms-title" class="ms-title">
@@ -13,7 +13,7 @@
           :class="[`ms-${c.kind}`, `ms-c${i}`]"
           :style="{ '--i': i }"
         >
-          <img v-if="c.img && !failed[c.id]" class="ms-img" :src="c.img" alt="" loading="lazy" decoding="async" draggable="false" @error="failed[c.id] = true" />
+          <img v-if="c.img && !failed[c.id]" class="ms-img" :src="c.img" :alt="c.alt || c.title" loading="lazy" decoding="async" draggable="false" @error="failed[c.id] = true" />
           <span v-if="c.kind === 'photo'" class="ms-shade" aria-hidden="true"></span>
           <svg v-else class="ms-deco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" v-html="c.icon"></svg>
 
@@ -47,11 +47,13 @@ const cards = [
     id: 'roles', kind: 'photo', cat: 'Branch control', title: 'Role-based permissions',
     text: 'Set role-based permissions for each branch.',
     img: 'https://images.unsplash.com/photo-1753354868616-544973e405c9?w=1200&q=80&auto=format&fit=crop',
+    alt: 'Branch manager configuring role-based permissions in Saptivo CRM',
   },
   {
     id: 'revenue', kind: 'photo', cat: 'Live numbers', title: 'Consolidated revenue',
     text: 'See consolidated revenue without waiting for end-of-day reports.',
     img: 'https://images.unsplash.com/photo-1742836531271-98fd8151d257?w=1200&q=80&auto=format&fit=crop',
+    alt: 'Business owner reviewing consolidated multi-branch revenue in Saptivo CRM',
   },
   {
     id: 'grow', kind: 'sand', cat: 'Room to grow', title: 'Saptivo grows with you',

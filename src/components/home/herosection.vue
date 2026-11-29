@@ -26,7 +26,7 @@
           </h1>
 
           <p class="lead">
-            Saptivo is an all-in-one cloud CRM and reliable CRM software Sri Lanka businesses use to manage customers, conversations and sales in one connected workspace.
+            Saptivo is an all-in-one cloud CRM system Sri Lanka businesses trust — reliable CRM software Sri Lanka teams use to manage customers, conversations and sales in one connected workspace.
           </p>
 
           <div class="actions">

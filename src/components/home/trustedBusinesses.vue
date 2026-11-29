@@ -12,7 +12,7 @@
         <span>
           <img
             :src="client.src"
-            :alt="client.name"
+            :alt="`${client.name} logo`"
             :width="client.w"
             :height="client.h"
             :style="{ '--dw': `${client.dw}px` }"

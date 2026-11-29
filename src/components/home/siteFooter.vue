@@ -168,7 +168,7 @@ const conversionLinks = [
       <section class="feature-section" aria-label="CRM features">
         <div class="feature-grid">
           <nav v-for="group in featureGroups" :key="group.title" class="feature-group" :aria-label="group.title">
-            <h2 class="footer-heading">{{ group.title }}</h2>
+            <p class="footer-heading">{{ group.title }}</p>
             <div class="footer-link-list">
               <router-link v-for="link in group.links" :key="link.href" :to="link.href">{{ link.label }}</router-link>
             </div>
@@ -183,11 +183,11 @@ const conversionLinks = [
           <div class="footer-link-list"><router-link v-for="link in industryLinks" :key="link.href" :to="link.href">{{ link.label }}</router-link></div>
         </nav>
         <nav class="footer-links" aria-label="Company and trust">
-          <h2 class="footer-heading">Company &amp; Trust</h2>
+          <p class="footer-heading">Company &amp; Trust</p>
           <div class="footer-link-list"><router-link v-for="link in companyLinks" :key="link.href" :to="link.href">{{ link.label }}</router-link></div>
         </nav>
         <nav class="footer-links" aria-label="Conversion">
-          <h2 class="footer-heading">Conversion</h2>
+          <p class="footer-heading">Conversion</p>
           <div class="footer-link-list"><router-link v-for="link in conversionLinks" :key="link.href" :to="link.href">{{ link.label }}</router-link></div>
         </nav>
       </section>
@@ -195,7 +195,7 @@ const conversionLinks = [
       <!-- Row 3: brand and client logos -->
       <section class="trusted-brands" aria-label="Saptivo and trusted businesses">
         <div class="footer-brand-block">
-          <router-link to="/" class="footer-brand" aria-label="Saptivo home"><img :src="logoSrc" alt="Saptivo" /></router-link>
+          <router-link to="/" class="footer-brand" aria-label="Saptivo home"><img :src="logoSrc" alt="Saptivo CRM logo" /></router-link>
           <p>One connected workspace for customers, sales, and every store you run.</p>
         </div>
         <ul class="trusted-logos">
@@ -203,11 +203,11 @@ const conversionLinks = [
             <span v-if="client.name === 'AutoSale.lk'" class="autosale" :aria-label="client.name">
               <!-- two copies of the same file: the badge keeps its size, the AUTOSALE.LK letters are scaled up -->
               <span class="autosale-art" :style="{ '--as-split-n': asSplit }">
-                <img class="as-badge" :src="client.src" :alt="client.name" :width="client.width" :height="client.height" loading="lazy" draggable="false" />
+                <img class="as-badge" :src="client.src" :alt="`${client.name} logo`" :width="client.width" :height="client.height" loading="lazy" draggable="false" />
                 <img class="as-text" :src="client.src" alt="" aria-hidden="true" :width="client.width" :height="client.height" loading="lazy" draggable="false" />
               </span>
             </span>
-            <span v-else :aria-label="client.name"><img :src="client.src" :alt="client.name" :width="client.width" :height="client.height" :style="{ '--dw': `${client.displayWidth}px` }" loading="lazy" draggable="false" /></span>
+            <span v-else :aria-label="client.name"><img :src="client.src" :alt="`${client.name} logo`" :width="client.width" :height="client.height" :style="{ '--dw': `${client.displayWidth}px` }" loading="lazy" draggable="false" /></span>
           </li>
         </ul>
       </section>
