@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <!-- Home Page -->
   <url>
     <loc>https://saptivo.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://saptivo.com/images/hero-dashboard.png</image:loc>
+      <image:title>Saptivo Cloud CRM Software Dashboard Sri Lanka</image:title>
+      <image:caption>All-in-one cloud CRM software for Sri Lankan businesses: leads, proposals, tax invoicing, WhatsApp Business API and 3CX integration.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://saptivo.com/saptivo-logo.png</image:loc>
+      <image:title>Saptivo CRM by Weblook International</image:title>
+    </image:image>
   </url>
 
   <!-- Core Hubs & Pages -->
