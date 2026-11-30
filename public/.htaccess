@@ -2,6 +2,24 @@
   RewriteEngine On
   RewriteBase /
 
+  # Force HTTPS and non-www canonical domain (https://saptivo.com)
+  RewriteCond %{HTTP_HOST} ^www\.saptivo\.com$ [NC]
+  RewriteRule ^(.*)$ https://saptivo.com/$1 [R=301,L]
+
+  # Legacy WordPress 301 SEO Redirects
+  RewriteRule ^packages/?$ /pricing/ [R=301,L]
+  RewriteRule ^about-us/?$ /about/ [R=301,L]
+  RewriteRule ^contact-us/?$ /contact/ [R=301,L]
+  RewriteRule ^departments/?$ /industries/ [R=301,L]
+  RewriteRule ^services/?$ /industries/ [R=301,L]
+  RewriteRule ^what-is-saptivo/?$ / [R=301,L]
+  RewriteRule ^faq/?$ / [R=301,L]
+  RewriteRule ^support/?$ /contact/ [R=301,L]
+  RewriteRule ^knowledge-base/?$ /features/ [R=301,L]
+  RewriteRule ^home-(old|old-2|old-3|r2)/?$ / [R=301,L]
+  RewriteRule ^features/3CX/?$ /features/3cx-crm-integration/ [R=301,L]
+  RewriteRule ^(sitemap_index|page-sitemap|post-sitemap|docs-sitemap|category-sitemap)\.xml$ /sitemap.xml [R=301,L]
+
   # Map legacy /saptivo/... asset paths to root /...
   RewriteRule ^saptivo/(.*)$ /$1 [L]
 
@@ -12,10 +30,25 @@
   RewriteRule . /index.html [L]
 </IfModule>
 
+# Gzip Compression for Core Web Vitals & PageSpeed SEO
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json application/ld+json image/svg+xml
+</IfModule>
+
+# Browser Caching for Static Assets & Fresh HTML/Sitemaps
 <IfModule mod_headers.c>
-  <FilesMatch "^(index\.html|favicon\.(ico|png)|saptivo-favicon\.png)$">
+  <FilesMatch "^(index\.html|favicon\.(ico|png)|saptivo-favicon\.png|sitemap\.xml|robots\.txt|llms\.txt|manifest\.webmanifest)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
     Header set Pragma "no-cache"
     Header set Expires 0
   </FilesMatch>
+
+  <FilesMatch "\.(js|css|woff2?|ttf|otf|eot|svg|png|jpe?g|webp|avif|gif|mp4|webm)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # Security & Trust Headers
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
 </IfModule>

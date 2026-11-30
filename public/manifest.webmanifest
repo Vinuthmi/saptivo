@@ -1,0 +1,23 @@
+{
+  "name": "Saptivo CRM Software",
+  "short_name": "Saptivo",
+  "description": "Saptivo CRM for Sri Lankan businesses: manage leads, send proposals, turn them into invoices with payment links, connect WhatsApp & 3CX, and track customers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f66a0a",
+  "icons": [
+    {
+      "src": "/saptivo-favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/saptivo-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

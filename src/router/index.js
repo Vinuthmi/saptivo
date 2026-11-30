@@ -344,14 +344,81 @@ const router = createRouter({
 })
 
 const siteOrigin = 'https://saptivo.com'
-const defaultTitle = 'Saptivo CRM Software for Sri Lankan Businesses'
+const defaultTitle = 'Saptivo CRM Software for Sri Lankan Businesses | Best Cloud CRM System'
 const defaultDescription =
-  'Saptivo CRM for Sri Lankan businesses: manage leads, send proposals, turn them into invoices with payment links and track customers. Book a free demo.'
+  'Saptivo CRM for Sri Lankan businesses: manage leads, send proposals, turn them into invoices with payment links, connect WhatsApp & 3CX, and track customers. Start a 14-day free trial.'
+const defaultKeywords =
+  'CRM software Sri Lanka, best CRM software in Sri Lanka, CRM system Sri Lanka, cloud CRM Sri Lanka, proposal to invoice CRM, WhatsApp CRM Sri Lanka, 3CX CRM integration, Vodia PBX CRM, multi-branch CRM, inventory & AMC software, Saptivo CRM'
+
+const canonicalOverrides = {
+  '/features/3CX/': '/features/3cx-crm-integration/',
+  '/reseller/': '/reseller-program/',
+  '/reseller-signup/': '/reseller/signup/',
+  '/retail/': '/industries/retail/',
+}
+
+const sectionLabels = {
+  features: 'Features',
+  industries: 'Industries',
+  integrations: 'Integrations',
+  security: 'Security',
+  pricing: 'Pricing',
+  'reseller-program': 'Reseller Program',
+  reseller: 'Reseller Program',
+  about: 'About Us',
+  contact: 'Contact',
+}
+
+function buildBreadcrumbs(cleanPath, pageTitle) {
+  const items = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: `${siteOrigin}/`,
+    },
+  ]
+
+  if (cleanPath === '/') {
+    return items
+  }
+
+  const segments = cleanPath.replace(/^\/+|\/+$/g, '').split('/')
+  if (segments.length === 1) {
+    const label = sectionLabels[segments[0]] || pageTitle.split('|')[0].trim()
+    items.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: label,
+      item: `${siteOrigin}/${segments[0]}/`,
+    })
+  } else if (segments.length >= 2) {
+    const parentSlug = segments[0]
+    const parentUrl =
+      parentSlug === 'reseller' ? `${siteOrigin}/reseller-program/` : `${siteOrigin}/${parentSlug}/`
+    const parentLabel = sectionLabels[parentSlug] || parentSlug
+    items.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: parentLabel,
+      item: parentUrl,
+    })
+    items.push({
+      '@type': 'ListItem',
+      position: 3,
+      name: pageTitle.split('|')[0].trim(),
+      item: `${siteOrigin}${cleanPath}`,
+    })
+  }
+
+  return items
+}
 
 router.afterEach((to) => {
   const title = to.meta.title ?? defaultTitle
   const desc = to.meta.description ?? defaultDescription
-  const cleanPath = to.path === '/' ? '/' : `${to.path.replace(/\/+$/, '')}/`
+  const rawPath = to.path === '/' ? '/' : `${to.path.replace(/\/+$/, '')}/`
+  const cleanPath = canonicalOverrides[rawPath] ?? rawPath
   const canonicalUrl = `${siteOrigin}${cleanPath}`
 
   document.title = title
@@ -361,10 +428,23 @@ router.afterEach((to) => {
     description.setAttribute('content', desc)
   }
 
+  const keywords = document.querySelector('meta[name="keywords"]')
+  if (keywords) {
+    const pageKeywordPrefix = title.split('|')[0].trim()
+    keywords.setAttribute(
+      'content',
+      to.meta.keywords ?? `${pageKeywordPrefix}, ${defaultKeywords}`,
+    )
+  }
+
   const canonical = document.querySelector('link[rel="canonical"]')
   if (canonical) {
     canonical.setAttribute('href', canonicalUrl)
   }
+
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => {
+    link.setAttribute('href', canonicalUrl)
+  })
 
   const ogTitle = document.querySelector('meta[property="og:title"]')
   if (ogTitle) {
@@ -379,6 +459,51 @@ router.afterEach((to) => {
   const ogUrl = document.querySelector('meta[property="og:url"]')
   if (ogUrl) {
     ogUrl.setAttribute('content', canonicalUrl)
+  }
+
+  const twitterTitle = document.querySelector('meta[name="twitter:title"]')
+  if (twitterTitle) {
+    twitterTitle.setAttribute('content', title)
+  }
+
+  const twitterDescription = document.querySelector('meta[name="twitter:description"]')
+  if (twitterDescription) {
+    twitterDescription.setAttribute('content', desc)
+  }
+
+  const webpageSchemaEl = document.getElementById('schema-webpage')
+  if (webpageSchemaEl) {
+    webpageSchemaEl.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: title,
+      description: desc,
+      inLanguage: 'en-US',
+      isPartOf: { '@id': `${siteOrigin}/#website` },
+      about: { '@id': `${siteOrigin}/#software` },
+      publisher: { '@id': `${siteOrigin}/#organization` },
+      breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
+    })
+  }
+
+  const breadcrumbSchemaEl = document.getElementById('schema-breadcrumb')
+  if (breadcrumbSchemaEl) {
+    breadcrumbSchemaEl.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: buildBreadcrumbs(cleanPath, title),
+    })
+  }
+
+  if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+    window.gtag('event', 'page_view', {
+      page_title: title,
+      page_location: canonicalUrl,
+      page_path: cleanPath,
+    })
   }
 })
 

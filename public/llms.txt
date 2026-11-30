@@ -1,0 +1,48 @@
+# Saptivo CRM — All-in-One Cloud CRM Software for Sri Lankan & Global Businesses
+
+> Saptivo (https://saptivo.com/) is an all-in-one cloud Customer Relationship Management (CRM) platform built by Weblook International (Pvt) Ltd. (established 1997, Colombo, Sri Lanka). Saptivo combines lead & contact management, visual sales pipelines, proposals/quotations to tax invoicing with payment links, official WhatsApp Business API team inbox, 3CX & Vodia PBX call integration, multi-branch & multi-warehouse inventory, service/AMC contract management, help desk ticketing, AI CRM, and workflow automation in one connected workspace.
+
+- **Website:** https://saptivo.com/
+- **Company:** Weblook International (Pvt) Ltd., 207/23 Dharmapala Mawatha, Colombo 07, 00700, Sri Lanka
+- **Sales & Demos:** hello@saptivo.com | +94 112 000 569 (Sri Lanka) | +61 2 888 00 333 (Australia) | +1 403 8 000 111 (Canada)
+- **Free Trial:** 14-day full-feature free trial — no setup fee, no upgrade fees, no credit card required.
+
+## Core Pages
+
+- [Home](https://saptivo.com/): Overview of Saptivo Cloud CRM for Sri Lankan and international SMEs and enterprises.
+- [All CRM Features](https://saptivo.com/features/): Explore all 16 integrated Saptivo CRM modules.
+- [Industries We Serve](https://saptivo.com/industries/): Tailored CRM workflows for retail, wholesale distribution, contractors, field service, and startups.
+- [CRM Integrations](https://saptivo.com/integrations/): Official WhatsApp Business API, 3CX, Vodia PBX, Facebook Lead Ads, WordPress forms, Google Calendar, and REST APIs.
+- [Security & Data Protection](https://saptivo.com/security/): 2FA, role-based access control (RBAC), device verification, session timeouts, encryption, and full audit trails.
+- [CRM Pricing](https://saptivo.com/pricing/): Transparent per-user cloud CRM pricing with a 14-day free trial and zero setup fees.
+- [Reseller Program](https://saptivo.com/reseller-program/): Partner with Saptivo to offer cloud CRM under your brand or earn recurring commissions.
+- [Become a Reseller](https://saptivo.com/reseller/signup/): Apply to join the Saptivo reseller partner network.
+- [About Saptivo](https://saptivo.com/about/): Built by Weblook International (Pvt) Ltd., serving 5,000+ businesses since 1997.
+- [Contact Us](https://saptivo.com/contact/): Book a free CRM demo or talk to our Colombo, Australia, and Canada teams.
+
+## 16 CRM Feature Modules
+
+- [Lead & Contact Management](https://saptivo.com/features/lead-management/): Capture leads automatically from website forms, Facebook Lead Ads, and WhatsApp; deduplicate, score, and assign leads in seconds.
+- [Sales Pipeline & Deal Tracking](https://saptivo.com/features/sales-pipeline/): Kanban deal stages, automated follow-up reminders, and weighted revenue forecasting.
+- [Quotations, Proposals & Tax Invoicing](https://saptivo.com/features/quotations-invoicing/): Build branded quotes from your product catalog, send via WhatsApp/email, and convert to LKR/multi-currency tax invoices with online payment links in one click.
+- [WhatsApp Business API CRM](https://saptivo.com/features/whatsapp-crm/): Official shared team inbox, chat assignment, approved broadcast templates, and full conversation history on every customer timeline.
+- [3CX Phone System CRM Integration](https://saptivo.com/features/3cx-crm-integration/): Real-time caller ID pop-ups, click-to-call, and automatic logging of inbound, outbound, and missed calls.
+- [Vodia PBX Integration & AI Voice Calls](https://saptivo.com/features/vodia-integration/): Connect Vodia PBX with automated call logging and AI voice agents for reminders and follow-ups.
+- [Multi-Branch Management](https://saptivo.com/features/multi-branch-management/): Manage 1 to 100+ branches with branch-level permissions, staff access, and consolidated or per-branch reporting.
+- [Inventory & Multi-Warehouse Management](https://saptivo.com/features/inventory-management/): Real-time stock tracking, stock transfers, reorder alerts, and warehouse-level visibility linked to quotations and invoices.
+- [Service & AMC Management](https://saptivo.com/features/service-maintenance-management/): Track annual maintenance contracts (AMCs), warranty expiries, preventive maintenance schedules, and field technician visits.
+- [Help Desk & Ticketing](https://saptivo.com/features/help-desk/): Multi-channel support tickets, SLA tracking, escalation rules, and complete customer history.
+- [CRM Workflow Automation](https://saptivo.com/features/workflow-automation/): Trigger-based rules for lead routing, task creation, WhatsApp/email alerts, and stage updates.
+- [CRM Marketing Campaigns](https://saptivo.com/features/marketing-campaigns/): Segment customers and launch targeted WhatsApp, SMS, and email campaigns with ROI tracking.
+- [AI CRM](https://saptivo.com/features/ai-crm/): Built-in AI lead scoring, conversation summaries, smart reply drafting, and sales insights.
+- [Self-Service Customer Portal](https://saptivo.com/features/customer-portal/): Branded client portal to view and approve proposals, download or pay invoices, and submit support tickets.
+- [Mobile CRM App](https://saptivo.com/features/mobile-crm/): iOS and Android access for field sales reps and service technicians on the go.
+- [Reports & Analytics](https://saptivo.com/features/reports-analytics/): Real-time dashboards for sales conversion, rep performance, revenue, and service SLAs.
+
+## Industry Solutions
+
+- [Retail CRM Software](https://saptivo.com/industries/retail/): For retail chains, showrooms, and multi-outlet businesses.
+- [Wholesale & Distribution CRM](https://saptivo.com/industries/wholesale-distribution/): Dealer pricing tiers, credit limits, outstanding balance tracking, and multi-warehouse fulfillment.
+- [CRM for Contractors & Project Services](https://saptivo.com/industries/contractors-services/): Site visits, BOQs/estimates, project milestones, and progressive invoicing.
+- [Field Service & Maintenance CRM](https://saptivo.com/industries/field-service/): Technician dispatch, asset serial tracking, AMC renewals, and mobile job sheets.
+- [CRM for Startups & SMEs](https://saptivo.com/industries/startups/): Fast-onboarding cloud CRM that scales from 1 user to hundreds.
