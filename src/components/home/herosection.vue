@@ -96,7 +96,7 @@ onBeforeUnmount(() => io?.disconnect());
   isolation: isolate;
   overflow: hidden;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   width: 100%;
   min-height: 66vh;
@@ -123,14 +123,18 @@ onBeforeUnmount(() => io?.disconnect());
   z-index: 1;
   pointer-events: none;
   background:
-    radial-gradient(
-      ellipse 58% 68% at 50% 50%,
-      rgba(8, 10, 14, 0.48) 0%,
-      rgba(8, 10, 14, 0.30) 38%,
-      rgba(8, 10, 14, 0.12) 68%,
-      rgba(8, 10, 14, 0) 100%
+    linear-gradient(
+      180deg,
+      rgba(8, 10, 14, 0.05) 0%,
+      rgba(8, 10, 14, 0.18) 45%,
+      rgba(8, 10, 14, 0.58) 100%
     ),
-    rgba(8, 10, 14, 0.18);
+    radial-gradient(
+      ellipse 60% 55% at 50% 78%,
+      rgba(8, 10, 14, 0.45) 0%,
+      rgba(8, 10, 14, 0.22) 45%,
+      rgba(8, 10, 14, 0) 100%
+    );
 }
 .wrap {
   position: relative;
@@ -140,7 +144,7 @@ onBeforeUnmount(() => io?.disconnect());
   align-items: center;
   width: min(980px, calc(100% - 40px));
   margin: 0 auto;
-  padding: clamp(36px, 4.5vw, 72px) 0 clamp(32px, 3vw, 48px);
+  padding: clamp(36px, 4.5vw, 72px) 0 clamp(20px, 2.2vw, 32px);
 }
 .hero-copy { text-align: center; }
 h1 {
